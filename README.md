@@ -1,2 +1,24 @@
-# employee_management_system
+# Employee Management System
+A simple Employee Management System using Python and MySQL.
+
+
+## Features
+- Add new Employee
+- View All Employees
+- Update Employee (Name, Email, Department, Salary - Single or All fields)
+- Delete Employee
+
+## Technologies used
+- Python
+- MySQL
+- MySQL Connector
+
+## How to Run
+1.Create Database 'company-db' in MySQL
+2.Create table 'employees'
+3.Update MySQL password in 'main.py'
+4.Run 'Python main.py'
+
+
+
 Employee Management System using python and MySQL
