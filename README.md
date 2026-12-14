@@ -14,6 +14,8 @@ A simple Employee Management System using Python and MySQL.
 - MySQL Connector
 
 ## How to Run
+Employee Management System using python and MySQL
+
 1.Create Database 'employee_management' in MySQL.
 
 2.Create table 'employees'.
@@ -24,4 +26,4 @@ A simple Employee Management System using Python and MySQL.
 
 
 
-Employee Management System using python and MySQL
+
