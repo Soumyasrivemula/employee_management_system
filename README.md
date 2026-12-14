@@ -14,10 +14,10 @@ A simple Employee Management System using Python and MySQL.
 - MySQL Connector
 
 ## How to Run
-1.Create Database 'company-db' in MySQL
-2.Create table 'employees'
-3.Update MySQL password in 'main.py'
-4.Run 'Python main.py'
+1.Create Database 'employee_management' in MySQL.
+2.Create table 'employees'.
+3.Update MySQL password in 'main.py'.
+4.Run 'Python main.py'.
 
 
 
